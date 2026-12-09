@@ -15,3 +15,10 @@ Descarga el archivo `.whl` desde la sección Releases y luego instala con:
 
 Powershell
 py -3.13 -m pip install llama_cpp_python-0.3.20-py3-none-win_amd64.whl
+
+## Dependabot
+
+- **Configuración:** [`.github/dependabot.yml`](.github/dependabot.yml)
+- **Alerts / updates:** [Dependabot](https://github.com/daos209/llama-cpp-python-wheels/security/dependabot)
+
+Las actualizaciones y correcciones de seguridad se revisan en PRs; **no hay merge automático**.
